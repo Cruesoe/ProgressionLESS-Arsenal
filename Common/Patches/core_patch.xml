@@ -36,7 +36,7 @@
                 <Operation Class="PatchOperationReplace">
                     <xpath>Defs/ThingDef[defName="MeleeWeapon_Gladius"]/recipeMaker/researchPrerequisite</xpath>
                     <value>
-                        <researchPrerequisite>Ferny_Gladius</researchPrerequisite>
+                        <researchPrerequisite>Ferny_Mace</researchPrerequisite>
                     </value>
                 </Operation>
                 <Operation Class="PatchOperationReplace">
