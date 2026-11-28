@@ -182,6 +182,7 @@
     <researchViewY>0.70</researchViewY>
     <prerequisites>
       <li>RecurveBow</li>
+      <li>Ferny_Mace</li>
     </prerequisites>
   </ResearchProjectDef>
 

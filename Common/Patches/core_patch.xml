@@ -108,6 +108,7 @@
                         <prerequisites>
                             <li>RecurveBow</li>
                             <li MayRequire="DankPyon.Medieval.Overhaul">DankPyon_HuntingBow</li>
+                            <li>Ferny_Mace</li>
                         </prerequisites>
                     </value>
                 </Operation>

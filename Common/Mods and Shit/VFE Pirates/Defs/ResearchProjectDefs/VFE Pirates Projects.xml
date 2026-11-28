@@ -12,6 +12,7 @@
     <researchViewY>1.40</researchViewY>
     <prerequisites>
       <li>Smithing</li>
+      <li>Ferny_Mace</li>
     </prerequisites>
   </ResearchProjectDef>
 </Defs>

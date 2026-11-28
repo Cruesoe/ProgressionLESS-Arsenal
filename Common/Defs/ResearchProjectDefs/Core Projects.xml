@@ -52,7 +52,10 @@
     <tab>Ferny_Arsenal</tab>
     <researchViewX>4.00</researchViewX>
     <researchViewY>2.80</researchViewY>
-    <prerequisites><li>Brewing</li></prerequisites>
+    <prerequisites>
+      <li>Brewing</li>
+      <li>Ferny_Mace</li>
+    </prerequisites>
   </ResearchProjectDef>
 
   <ResearchProjectDef>
