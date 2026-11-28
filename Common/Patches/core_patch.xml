@@ -76,6 +76,7 @@
                         <value>
                             <prerequisites>
                                 <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Bow</li>
+                                <li>Ferny_Knife</li>
                             </prerequisites>
                         </value>
                     </match>
@@ -84,6 +85,7 @@
                         <value>
                             <prerequisites>
                                 <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Bow</li>
+                                <li>Ferny_Knife</li>
                             </prerequisites>
                         </value>
                     </nomatch>

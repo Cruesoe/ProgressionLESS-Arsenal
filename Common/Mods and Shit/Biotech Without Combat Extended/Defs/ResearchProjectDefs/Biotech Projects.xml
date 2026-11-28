@@ -12,6 +12,7 @@
     <researchViewY>0.70</researchViewY>
     <prerequisites>
       <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Bow</li>
+      <li>Ferny_Knife</li>
     </prerequisites>
   </ResearchProjectDef>
 

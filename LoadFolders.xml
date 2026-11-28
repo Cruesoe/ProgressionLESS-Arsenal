@@ -38,6 +38,7 @@
     <li IfModActive="det.keshig">Common/Mods and Shit/Keshig</li>
     <li IfModActive="tug.Minotaur">Common/Mods and Shit/Roo Minotaur Base</li>
     <li IfModActive="tug.Satyr">Common/Mods and Shit/Roo Satyr</li>
+    <li IfModActive="tug.SatyrFaun.Expanded">Common/Mods and Shit/Roo Satyr and Faun</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Common/Mods and Shit/VFE Settlers</li>
     <li IfModActive="VexedTrees980.RimElvesBiotech">Common/Mods and Shit/Rim-Elves</li>
     <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods and Shit/Mythic Ages Ranged</li>
@@ -131,6 +132,7 @@
     <li IfModActive="det.keshig">Common/Mods and Shit/Keshig</li>
     <li IfModActive="tug.Minotaur">Common/Mods and Shit/Roo Minotaur Base</li>
     <li IfModActive="tug.Satyr">Common/Mods and Shit/Roo Satyr</li>
+    <li IfModActive="tug.SatyrFaun.Expanded">Common/Mods and Shit/Roo Satyr and Faun</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Common/Mods and Shit/VFE Settlers</li>
     <li IfModActive="VexedTrees980.RimElvesBiotech">Common/Mods and Shit/Rim-Elves</li>
     <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods and Shit/Mythic Ages Ranged</li>
