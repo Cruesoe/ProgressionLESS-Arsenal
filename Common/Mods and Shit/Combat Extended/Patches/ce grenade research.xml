@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Molotovs: molotov cocktails replace GAE basic explosives -->
   <Operation Class="PatchOperationSequence">
     <operations>
       <li Class="PatchOperationConditional">
@@ -45,7 +44,6 @@
     </operations>
   </Operation>
 
-  <!-- Frag grenades: retain CE Machining -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[defName="MakeFragGrenade"][
@@ -73,7 +71,6 @@
     </match>
   </Operation>
 
-  <!-- Tear gas grenades -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_SmokeGrenades"]</xpath>
     <match Class="PatchOperationSequence">

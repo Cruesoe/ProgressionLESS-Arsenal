@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- The high-frequency blade joins military melee weapons; the project takes the blade's cost and bench -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_CombatKnife"]/baseCost</xpath>
     <value><baseCost>600</baseCost></value>
@@ -14,7 +13,6 @@
     <value><description>Craft military melee weapons, from combat knives, shovels and batons to high-frequency blades.</description></value>
   </Operation>
 
-  <!-- The blade keeps the research its own project needed -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="GS_Blade"]/recipeMaker/researchPrerequisite</xpath>
     <match Class="PatchOperationRemove">

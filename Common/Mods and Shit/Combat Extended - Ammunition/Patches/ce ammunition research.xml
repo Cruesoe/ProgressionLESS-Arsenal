@@ -63,7 +63,6 @@
     </match>
   </Operation>
 
-  <!-- Gunsmithing migration: GAE optional, any additive patch order. -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/ThingDef[

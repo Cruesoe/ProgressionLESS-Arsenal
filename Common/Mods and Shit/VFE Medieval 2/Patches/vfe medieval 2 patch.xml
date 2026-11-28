@@ -49,7 +49,7 @@
               <researchPrerequisite>Ferny_HeavyMace</researchPrerequisite>
             </value>
           </Operation>
-          <!-- Throwing axe: primitive weapons when VFE Settlers or VE Weapons is active, else Axes; Combat Extended replaces its recipeMaker with its own recipe -->
+          <!-- Throwing axe: primitive weapons with VFE Settlers or VE Weapons, else Axes; Combat Extended replaces its recipeMaker -->
           <Operation Class="PatchOperationConditional">
             <xpath>Defs/ThingDef[defName="VFEM2_ThrowingAxe"]/recipeMaker/researchPrerequisite</xpath>
             <match Class="PatchOperationConditional">

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Metal primitive ammo -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -109,7 +108,6 @@
     </match>
   </Operation>
 
-  <!-- Ordinary arrows, including MO iron -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/*[defName="VFET_Bow"]</xpath>
     <match Class="PatchOperationSequence">
@@ -181,7 +179,6 @@
     </match>
   </Operation>
 
-  <!-- Pila -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[defName="MakeAmmo_Pilum"][
@@ -236,7 +233,6 @@
     </match>
   </Operation>
 
-  <!-- Throwing knives -->
   <Operation Class="PatchOperationSequence">
     <operations>
       <li Class="PatchOperationConditional">
@@ -295,7 +291,6 @@
     </operations>
   </Operation>
 
-  <!-- Rubber ammunition -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_RubberPistol"]</xpath>
     <match Class="PatchOperationSequence">
@@ -370,7 +365,6 @@
     </match>
   </Operation>
 
-  <!-- Tranquilizer darts -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_RubberPistol"]</xpath>
     <match Class="PatchOperationSequence">
@@ -445,7 +439,6 @@
     </match>
   </Operation>
 
-  <!-- Taser ammunition -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_RubberPistol"]</xpath>
     <match Class="PatchOperationSequence">
@@ -520,7 +513,6 @@
     </match>
   </Operation>
 
-  <!-- Tear gas cartridges -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_TearGasLauncher"]</xpath>
     <match Class="PatchOperationSequence">
@@ -582,7 +574,6 @@
     </match>
   </Operation>
 
-  <!-- Giant arrows -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -643,7 +634,6 @@
     </match>
   </Operation>
 
-  <!-- Metal giant arrowheads -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -700,7 +690,6 @@
     </match>
   </Operation>
 
-  <!-- Forsaken arrows -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_Crossbow"]</xpath>
     <match Class="PatchOperationSequence">
@@ -789,7 +778,6 @@
     </match>
   </Operation>
 
-  <!-- Nerve spiker bolts -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="BioferriteExtraction"]</xpath>
     <match Class="PatchOperationConditional">

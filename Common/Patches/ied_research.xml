@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- IEDs holds every industrial IED trap; costs as much as its most expensive member (deadlife IED) -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ResearchProjectDef[defName="IEDs"]/baseCost</xpath>
     <value>

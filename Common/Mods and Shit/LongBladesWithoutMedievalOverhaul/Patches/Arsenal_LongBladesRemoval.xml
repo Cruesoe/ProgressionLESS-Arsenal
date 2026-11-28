@@ -5,7 +5,6 @@
     <xpath>/Defs[not(*[researchPrerequisites/li="LongBlades" or researchPrerequisite="LongBlades" or recipeMaker[not(@IsNull)]/researchPrerequisite="LongBlades" or recipeMaker[not(@IsNull)]/researchPrerequisites/li="LongBlades" or plant/sowResearchPrerequisites/li="LongBlades"])]/ResearchProjectDef[defName="LongBlades"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
-        <!-- Projects that followed Long blades follow swords instead -->
         <li Class="PatchOperationConditional">
           <xpath>Defs/ResearchProjectDef/prerequisites/li[text()="LongBlades"]</xpath>
           <match Class="PatchOperationReplace">
