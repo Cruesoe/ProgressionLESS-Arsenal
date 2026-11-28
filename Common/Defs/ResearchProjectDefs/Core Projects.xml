@@ -2,20 +2,6 @@
 <Defs>
 
   <ResearchProjectDef>
-    <defName>Ferny_Knife</defName>
-    <label>knife</label>
-    <description>Craft small metal blades with handles, useful for quick cuts and close-range stabbing.</description>
-    <baseCost>100</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tab>Ferny_Arsenal</tab>
-    <researchViewX>0.00</researchViewX>
-    <researchViewY>2.80</researchViewY>
-    <prerequisites>
-      <li MayRequire="VanillaExpanded.VWETB,OskarPotocki.VFE.Tribals">VFET_Weapons</li>
-    </prerequisites>
-  </ResearchProjectDef>
-
-  <ResearchProjectDef>
     <defName>Ferny_Mace</defName>
     <label>mace</label>
     <description>Craft refined impact weapons with weighted heads for efficient, armor-crushing swings.</description>

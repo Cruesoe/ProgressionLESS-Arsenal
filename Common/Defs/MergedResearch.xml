@@ -15,20 +15,6 @@
     </prerequisites>
   </VFETribals.TribalResearchProjectDef>
 
-  <ResearchProjectDef MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vwe">
-    <defName>Ferny_Hatchet</defName>
-    <label>hatchets</label>
-    <description>Craft light hatchets and tomahawks for chopping and throwing.</description>
-    <baseCost>150</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tab>Ferny_Arsenal</tab>
-    <researchViewX>0.00</researchViewX>
-    <researchViewY>2.10</researchViewY>
-    <prerequisites>
-      <li MayRequire="VanillaExpanded.VWETB,OskarPotocki.VFE.Tribals">VFET_Weapons</li>
-    </prerequisites>
-  </ResearchProjectDef>
-
   <ResearchProjectDef>
     <defName>Ferny_Axe</defName>
     <label>axes</label>
@@ -39,7 +25,7 @@
     <researchViewX>1.00</researchViewX>
     <researchViewY>2.10</researchViewY>
     <prerequisites>
-      <li MayRequire="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Ferny_Hatchet</li>
+      <li>Ferny_Knife</li>
       <li>Smithing</li>
     </prerequisites>
   </ResearchProjectDef>
@@ -1278,6 +1264,20 @@
     <researchViewY>0.00</researchViewY>
     <prerequisites>
       <li>IEDs</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Ferny_Knife</defName>
+    <label>primitive weapons</label>
+    <description>Craft knives, hatchets and tomahawks for close fighting and throwing.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>Ferny_Arsenal</tab>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>2.80</researchViewY>
+    <prerequisites>
+      <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Weapons</li>
     </prerequisites>
   </ResearchProjectDef>
 
