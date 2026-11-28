@@ -68,8 +68,16 @@
                     <xpath>Defs/ThingDef[defName="VFES_BearTrap"]/researchPrerequisites</xpath>
                     <value>
                         <researchPrerequisites>
-                            <li>Ferny_BearTrap</li>
+                            <li>Ferny_Mace</li>
                         </researchPrerequisites>
+                    </value>
+                </Operation>
+                <!-- Siege equipment exists only without Medieval Overhaul -->
+                <Operation Class="PatchOperationAdd">
+                    <success>Always</success>
+                    <xpath>Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]/prerequisites</xpath>
+                    <value>
+                        <li>Ferny_Mace</li>
                     </value>
                 </Operation>
     

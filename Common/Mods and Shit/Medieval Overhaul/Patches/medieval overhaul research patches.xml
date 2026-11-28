@@ -120,6 +120,12 @@
                         <description>Craft broad, stout single-edged blades for militia close combat.</description>
                     </value>
                 </Operation>
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ResearchProjectDef[defName="DankPyon_BasicBlades"]/prerequisites</xpath>
+                    <value>
+                        <li>Ferny_Mace</li>
+                    </value>
+                </Operation>
                 <Operation Class="PatchOperationReplace">
                     <xpath>Defs/ResearchProjectDef[defName="DankPyon_BasicBlades"]/researchViewX</xpath>
                     <value>
@@ -193,6 +199,7 @@
                     <value>
                         <prerequisites>
                             <li>Ferny_Spear</li>
+                            <li>Ferny_Mace</li>
                         </prerequisites>
                     </value>
                 </Operation>
