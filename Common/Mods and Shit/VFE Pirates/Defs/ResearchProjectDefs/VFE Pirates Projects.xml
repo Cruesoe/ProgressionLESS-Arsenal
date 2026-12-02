@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-  <ResearchProjectDef MayRequire="OskarPotocki.VFE.Pirates,OskarPotocki.VFE.Medieval2">
+  <ResearchProjectDef MayRequire="OskarPotocki.VFE.Pirates">
     <defName>Ferny_Cannon</defName>
     <label>cannon</label>
     <description>Build early gunpowder artillery that hurls heavy shot from a fixed carriage.</description>

@@ -32,8 +32,25 @@
                   <li Class="PatchOperationReplace">
                       <xpath>Defs/ResearchProjectDef[defName="VFEC_Scorpion"]/label</xpath>
                       <value>
-                        <label>Jewelry</label>
+                        <label>Republic jewelry</label>
                       </value>
+                  </li>
+                  <li Class="PatchOperationConditional">
+                      <xpath>Defs/ResearchProjectDef[defName="VFEC_Scorpion"]/prerequisites</xpath>
+                      <match Class="PatchOperationAdd">
+                          <xpath>Defs/ResearchProjectDef[defName="VFEC_Scorpion"]/prerequisites</xpath>
+                          <value>
+                            <li>Stonecutting</li>
+                          </value>
+                      </match>
+                      <nomatch Class="PatchOperationAdd">
+                          <xpath>Defs/ResearchProjectDef[defName="VFEC_Scorpion"]</xpath>
+                          <value>
+                            <prerequisites>
+                              <li>Stonecutting</li>
+                            </prerequisites>
+                          </value>
+                      </nomatch>
                   </li>
                   <li Class="PatchOperationReplace">
                       <xpath>Defs/ThingDef[defName="DankPyon_JewelryBench"]/researchPrerequisites</xpath>

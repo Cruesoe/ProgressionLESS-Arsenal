@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleBuildDef[defName="MVO_Cannon_Blueprint"]/label</xpath>
+    <value><label>naval cannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="MVO_Cannon"]/label</xpath>
+    <value><label>naval cannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="MVO_Cannon_Turret"]/label</xpath>
+    <value><label>naval cannon</label></value>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Pirates</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleBuildDef[defName="MVO_Cannon_Blueprint"]/researchPrerequisites</xpath>
+          <value><researchPrerequisites><li>Ferny_Cannon</li></researchPrerequisites></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MVO_Cannonball"]/recipeMaker/researchPrerequisite</xpath>
+          <value><researchPrerequisite>Ferny_Cannon</researchPrerequisite></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFEP_Turret_Cannon"]/comps/li[@Class="CompProperties_Refuelable"]/fuelFilter/thingDefs/li</xpath>
+          <value><li>MVO_Cannonball</li></value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ResearchProjectDef[defName="MVO_Cannon"]</xpath>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
