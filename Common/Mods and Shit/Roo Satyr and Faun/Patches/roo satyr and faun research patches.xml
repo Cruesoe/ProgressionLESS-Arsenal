@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="RBSFE_FaeCraftables"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="RBSFE_FaeCraftables"]/prerequisites</xpath>
+      <value>
+        <li>Ferny_Knife</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="RBSFE_FaeCraftables"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Ferny_Knife</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

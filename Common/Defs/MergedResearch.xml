@@ -15,20 +15,6 @@
     </prerequisites>
   </VFETribals.TribalResearchProjectDef>
 
-  <ResearchProjectDef MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vwe">
-    <defName>Ferny_Hatchet</defName>
-    <label>hatchets</label>
-    <description>Craft light hatchets and tomahawks for chopping and throwing.</description>
-    <baseCost>150</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tab>Ferny_Arsenal</tab>
-    <researchViewX>0.00</researchViewX>
-    <researchViewY>2.10</researchViewY>
-    <prerequisites>
-      <li MayRequire="VanillaExpanded.VWETB,OskarPotocki.VFE.Tribals">VFET_Weapons</li>
-    </prerequisites>
-  </ResearchProjectDef>
-
   <ResearchProjectDef>
     <defName>Ferny_Axe</defName>
     <label>axes</label>
@@ -39,7 +25,8 @@
     <researchViewX>1.00</researchViewX>
     <researchViewY>2.10</researchViewY>
     <prerequisites>
-      <li MayRequire="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Ferny_Hatchet</li>
+      <li>Ferny_Knife</li>
+      <li>Smithing</li>
     </prerequisites>
   </ResearchProjectDef>
 
@@ -82,7 +69,7 @@
     <researchViewX>3.00</researchViewX>
     <researchViewY>3.50</researchViewY>
     <prerequisites>
-      <li>Ferny_Gladius</li>
+      <li>Ferny_Mace</li>
     </prerequisites>
   </ResearchProjectDef>
 
@@ -101,20 +88,6 @@
   </ResearchProjectDef>
 
   <ResearchProjectDef MayRequireAnyOf="dankpyon.medieval.overhaul,oskarpotocki.vfe.medieval2,tug.minotaur,vanillaexpanded.vwe">
-    <defName>Ferny_BattleAxe</defName>
-    <label>battle axes and pikes</label>
-    <description>Forge battle axes, handaxes, longaxes and pikes for the line of battle.</description>
-    <baseCost>200</baseCost>
-    <techLevel>Medieval</techLevel>
-    <tab>Ferny_Arsenal</tab>
-    <researchViewX>2.00</researchViewX>
-    <researchViewY>2.10</researchViewY>
-    <prerequisites>
-      <li>Ferny_Axe</li>
-    </prerequisites>
-  </ResearchProjectDef>
-
-  <ResearchProjectDef MayRequireAnyOf="dankpyon.medieval.overhaul,oskarpotocki.vfe.medieval2,tug.minotaur,vanillaexpanded.vwe">
     <defName>Ferny_DaneAxe</defName>
     <label>great axes</label>
     <description>Forge dane axes, great axes, fighting axes and poleaxes.</description>
@@ -124,7 +97,7 @@
     <researchViewX>3.00</researchViewX>
     <researchViewY>2.80</researchViewY>
     <prerequisites>
-      <li MayRequireAnyOf="dankpyon.medieval.overhaul,oskarpotocki.vfe.medieval2,tug.minotaur,vanillaexpanded.vwe">Ferny_BattleAxe</li>
+      <li>Ferny_Mace</li>
     </prerequisites>
   </ResearchProjectDef>
 
@@ -209,6 +182,7 @@
     <researchViewY>0.70</researchViewY>
     <prerequisites>
       <li>RecurveBow</li>
+      <li>Ferny_Mace</li>
     </prerequisites>
   </ResearchProjectDef>
 
@@ -1277,6 +1251,35 @@
     <researchViewY>0.00</researchViewY>
     <prerequisites>
       <li>IEDs</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Ferny_Knife</defName>
+    <label>primitive weapons</label>
+    <description>Craft knives, hatchets and tomahawks for close fighting and throwing.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>Ferny_Arsenal</tab>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>2.80</researchViewY>
+    <prerequisites>
+      <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Weapons</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>Ferny_Mace</defName>
+    <label>medieval weapons</label>
+    <description>Forge maces, batons, gladii, battle axes and pikes for the line of battle.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <tab>Ferny_Arsenal</tab>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>2.80</researchViewY>
+    <prerequisites>
+      <li>Smithing</li>
+      <li>Ferny_Knife</li>
     </prerequisites>
   </ResearchProjectDef>
 

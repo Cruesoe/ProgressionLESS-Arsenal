@@ -6,7 +6,7 @@
     <match Class="PatchOperationReplace">
       <xpath>Defs/ThingDef[defName="VFES_Tomahawk"]/recipeMaker/researchPrerequisite</xpath>
       <value>
-        <researchPrerequisite>Ferny_Hatchet</researchPrerequisite>
+        <researchPrerequisite>Ferny_Knife</researchPrerequisite>
       </value>
     </match>
   </Operation>

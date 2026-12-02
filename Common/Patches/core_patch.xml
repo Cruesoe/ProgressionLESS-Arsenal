@@ -36,7 +36,7 @@
                 <Operation Class="PatchOperationReplace">
                     <xpath>Defs/ThingDef[defName="MeleeWeapon_Gladius"]/recipeMaker/researchPrerequisite</xpath>
                     <value>
-                        <researchPrerequisite>Ferny_Gladius</researchPrerequisite>
+                        <researchPrerequisite>Ferny_Mace</researchPrerequisite>
                     </value>
                 </Operation>
                 <Operation Class="PatchOperationReplace">
@@ -76,6 +76,7 @@
                         <value>
                             <prerequisites>
                                 <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Bow</li>
+                                <li>Ferny_Knife</li>
                             </prerequisites>
                         </value>
                     </match>
@@ -84,6 +85,7 @@
                         <value>
                             <prerequisites>
                                 <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Bow</li>
+                                <li>Ferny_Knife</li>
                             </prerequisites>
                         </value>
                     </nomatch>
@@ -106,6 +108,7 @@
                         <prerequisites>
                             <li>RecurveBow</li>
                             <li MayRequire="DankPyon.Medieval.Overhaul">DankPyon_HuntingBow</li>
+                            <li>Ferny_Mace</li>
                         </prerequisites>
                     </value>
                 </Operation>

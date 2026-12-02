@@ -2,49 +2,6 @@
 <Defs>
 
   <ResearchProjectDef>
-    <defName>Ferny_Knife</defName>
-    <label>knife</label>
-    <description>Craft small metal blades with handles, useful for quick cuts and close-range stabbing.</description>
-    <baseCost>100</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tab>Ferny_Arsenal</tab>
-    <researchViewX>0.00</researchViewX>
-    <researchViewY>2.80</researchViewY>
-    <prerequisites>
-      <li MayRequire="VanillaExpanded.VWETB,OskarPotocki.VFE.Tribals">VFET_Weapons</li>
-    </prerequisites>
-  </ResearchProjectDef>
-
-  <ResearchProjectDef>
-    <defName>Ferny_Mace</defName>
-    <label>mace</label>
-    <description>Craft refined impact weapons with weighted heads for efficient, armor-crushing swings.</description>
-    <baseCost>150</baseCost>
-    <techLevel>Medieval</techLevel>
-    <tab>Ferny_Arsenal</tab>
-    <researchViewX>2.00</researchViewX>
-    <researchViewY>1.40</researchViewY>
-    <prerequisites>
-      <li>Smithing</li>
-    </prerequisites>
-  </ResearchProjectDef>
-
-  <ResearchProjectDef>
-    <defName>Ferny_Gladius</defName>
-    <label>gladius</label>
-    <description>Craft short ancient-style swords balanced for fast stabbing and close slashing.</description>
-    <baseCost>150</baseCost>
-    <techLevel>Medieval</techLevel>
-    <tab>Ferny_Arsenal</tab>
-    <researchViewX>2.00</researchViewX>
-    <researchViewY>2.80</researchViewY>
-    <prerequisites>
-      <li>Smithing</li>
-      <li>Ferny_Knife</li>
-    </prerequisites>
-  </ResearchProjectDef>
-
-  <ResearchProjectDef>
     <defName>Ferny_BoltActionRifle</defName>
     <label>bolt-action rifle</label>
     <description>Craft long-barreled manually-cycled rifles for accurate hunting and careful long-range fire.</description>
@@ -95,7 +52,10 @@
     <tab>Ferny_Arsenal</tab>
     <researchViewX>4.00</researchViewX>
     <researchViewY>2.80</researchViewY>
-    <prerequisites><li>Brewing</li></prerequisites>
+    <prerequisites>
+      <li>Brewing</li>
+      <li>Ferny_Mace</li>
+    </prerequisites>
   </ResearchProjectDef>
 
   <ResearchProjectDef>

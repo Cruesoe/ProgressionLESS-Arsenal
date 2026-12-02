@@ -48,13 +48,13 @@
     <xpath>Defs/ThingDef[defName="AG_ForsakenBattleAxe"]/recipeMaker/researchPrerequisites</xpath>
     <match Class="PatchOperationAdd">
       <xpath>Defs/ThingDef[defName="AG_ForsakenBattleAxe"]/recipeMaker/researchPrerequisites</xpath>
-      <value><li>Ferny_Axe</li><li MayRequire="VanillaExpanded.VWE">Ferny_BattleAxe</li></value>
+      <value><li>Ferny_Axe</li><li MayRequire="VanillaExpanded.VWE">Ferny_Mace</li></value>
     </match>
     <nomatch Class="PatchOperationConditional">
       <xpath>Defs/ThingDef[defName="AG_ForsakenBattleAxe"]/recipeMaker</xpath>
       <match Class="PatchOperationAdd">
         <xpath>Defs/ThingDef[defName="AG_ForsakenBattleAxe"]/recipeMaker</xpath>
-        <value><researchPrerequisites><li>Ferny_Axe</li><li MayRequire="VanillaExpanded.VWE">Ferny_BattleAxe</li></researchPrerequisites></value>
+        <value><researchPrerequisites><li>Ferny_Axe</li><li MayRequire="VanillaExpanded.VWE">Ferny_Mace</li></researchPrerequisites></value>
       </match>
     </nomatch>
   </Operation>
@@ -405,6 +405,77 @@
       <match Class="PatchOperationAdd">
         <xpath>Defs/ThingDef[defName="Shell_Incendiary"]/recipeMaker</xpath>
         <value><researchPrerequisites><li>Ferny_IncendiaryLauncher</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_MeleeWeapon_Handaxe"]/recipeMaker/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_MeleeWeapon_Handaxe"]/recipeMaker/researchPrerequisites</xpath>
+      <value><li>Ferny_Axe</li></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="DankPyon_MeleeWeapon_Handaxe"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DankPyon_MeleeWeapon_Handaxe"]/recipeMaker</xpath>
+        <value><researchPrerequisites><li>Ferny_Axe</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DankPyon_MeleeWeapon_Longaxe"]/recipeMaker/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="DankPyon_MeleeWeapon_Longaxe"]/recipeMaker/researchPrerequisites</xpath>
+      <value><li>Ferny_Axe</li></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="DankPyon_MeleeWeapon_Longaxe"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="DankPyon_MeleeWeapon_Longaxe"]/recipeMaker</xpath>
+        <value><researchPrerequisites><li>Ferny_Axe</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RBME_EpsilonAxe"]/recipeMaker/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RBME_EpsilonAxe"]/recipeMaker/researchPrerequisites</xpath>
+      <value><li>Ferny_Axe</li></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="RBME_EpsilonAxe"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="RBME_EpsilonAxe"]/recipeMaker</xpath>
+        <value><researchPrerequisites><li>Ferny_Axe</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_BattleAxe"]/recipeMaker/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_BattleAxe"]/recipeMaker/researchPrerequisites</xpath>
+      <value><li>Ferny_Axe</li></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_BattleAxe"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_BattleAxe"]/recipeMaker</xpath>
+        <value><researchPrerequisites><li>Ferny_Axe</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker/researchPrerequisites</xpath>
+      <value><li>Ferny_Axe</li></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker</xpath>
+        <value><researchPrerequisites><li>Ferny_Axe</li></researchPrerequisites></value>
       </match>
     </nomatch>
   </Operation>

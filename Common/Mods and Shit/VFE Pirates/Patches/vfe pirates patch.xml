@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>          
 
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[@Name="VFEP_BaseCannonBuilding"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>Ferny_Cannon</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+
   <Operation Class="PatchOperationFindMod">
     <mods>
       <li>Vanilla Factions Expanded - Medieval 2</li>
     </mods>
     <match Class="PatchOperationSequence">
       <operations>
-        <li Class="PatchOperationReplace">
-          <xpath>Defs/ThingDef[@Name="VFEP_BaseCannonBuilding"]/researchPrerequisites</xpath>
-          <value>
-            <researchPrerequisites>
-              <li>Ferny_Cannon</li>
-            </researchPrerequisites>
-          </value>
-        </li>
         <!-- Generic Ammo Experience removes matchlocks -->
         <li Class="PatchOperationConditional">
           <xpath>Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/prerequisites</xpath>

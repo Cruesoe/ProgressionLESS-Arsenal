@@ -2,20 +2,6 @@
 <Defs>
 
   <ResearchProjectDef MayRequire="VanillaExpanded.VFESecurity">
-    <defName>Ferny_BearTrap</defName>
-    <label>bear trap</label>
-    <description>Build rearmable metal jaw traps that clamp down on large prey and intruders.</description>
-    <baseCost>400</baseCost>
-    <techLevel>Medieval</techLevel>
-    <tab>Ferny_Arsenal</tab>
-    <researchViewX>4.00</researchViewX>
-    <researchViewY>2.10</researchViewY>
-    <prerequisites>
-      <li>Smithing</li>
-      <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Hunting</li>
-    </prerequisites>
-  </ResearchProjectDef>
-  <ResearchProjectDef MayRequire="VanillaExpanded.VFESecurity">
     <defName>Ferny_DoubleAutocannonTurret</defName>
     <label>double autocannon turret</label>
     <description>Build twin-barreled heavy emplacements that trade accuracy for a punishing volume of autocannon fire.</description>

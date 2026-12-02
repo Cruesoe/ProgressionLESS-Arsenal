@@ -1,8 +1,12 @@
 <loadFolders>
   <v1.6>
-    <!-- Listed first so its patches run after every other folder's -->
+    <!-- Listed first so it runs after Merged and every other folder, once every item has moved -->
+    <li IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/LongBladesWithoutMedievalOverhaul</li>
+    <!-- Listed before the rest so its patches run after every other folder's -->
     <li>Common/Merged</li>
     <li>/</li>
+    <!-- Above Common so the multi-barrel turrets move after the VFE Security folders' patches, as they did from Common -->
+    <li IfModActive="vanillaexpanded.vfesecurity">Common/Mods and Shit/VFESecurityMultibarrel</li>
     <li>Common</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="oskarpotocki.vfe.mechanoid">Common/Mods and Shit/VFE Mechanoids</li>
@@ -11,6 +15,8 @@
     <li IfModActive="notdvd.eventide">Common/Mods and Shit/Eventide Warcasket</li>
     <li IfModActive="shunter.medicwarcasket">Common/Mods and Shit/Medic Warcasket</li>
     <li IfModActive="shunter.shipcrackerwarcasket">Common/Mods and Shit/Shipcracker Warcasket</li>
+    <li IfModActive="shunter.hemophagewarcasket">Common/Mods and Shit/Hemophage Warcasket</li>
+    <li IfModActive="OELS.MapVehicles.OceanExpansion">Common/Mods and Shit/Map Vehicles Ocean Expansion</li>
     <li IfModActive="vanillaexpanded.vfesecurity">Common/Mods and Shit/VFE Security</li>
     <!-- Searchlight keeps its own project only without Progression Furniture; with it, the searchlight is on electric lights -->
     <li IfModActive="vanillaexpanded.vfesecurity" IfModNotActive="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Common/Mods and Shit/VFE Security Without Progression Furniture</li>
@@ -34,6 +40,7 @@
     <li IfModActive="det.keshig">Common/Mods and Shit/Keshig</li>
     <li IfModActive="tug.Minotaur">Common/Mods and Shit/Roo Minotaur Base</li>
     <li IfModActive="tug.Satyr">Common/Mods and Shit/Roo Satyr</li>
+    <li IfModActive="tug.SatyrFaun.Expanded">Common/Mods and Shit/Roo Satyr and Faun</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Common/Mods and Shit/VFE Settlers</li>
     <li IfModActive="VexedTrees980.RimElvesBiotech">Common/Mods and Shit/Rim-Elves</li>
     <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods and Shit/Mythic Ages Ranged</li>
@@ -89,9 +96,13 @@
     <li IfModActiveAll="CETeam.CombatExtended,OskarPotocki.VFE.Tribals,VanillaExpanded.VWETB" IfModNotActive="ceprogression.ammo,Rosalina.Mating.Press">Common/Mods and Shit/Combat Extended - Ammunition - VWE Tribal Without Generic Ammo Experience</li>
   </v1.6>
   <v1.7>
-    <!-- Listed first so its patches run after every other folder's -->
+    <!-- Listed first so it runs after Merged and every other folder, once every item has moved -->
+    <li IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/LongBladesWithoutMedievalOverhaul</li>
+    <!-- Listed before the rest so its patches run after every other folder's -->
     <li>Common/Merged</li>
     <li>/</li>
+    <!-- Above Common so the multi-barrel turrets move after the VFE Security folders' patches, as they did from Common -->
+    <li IfModActive="vanillaexpanded.vfesecurity">Common/Mods and Shit/VFESecurityMultibarrel</li>
     <li>Common</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="oskarpotocki.vfe.mechanoid">Common/Mods and Shit/VFE Mechanoids</li>
@@ -100,6 +111,8 @@
     <li IfModActive="notdvd.eventide">Common/Mods and Shit/Eventide Warcasket</li>
     <li IfModActive="shunter.medicwarcasket">Common/Mods and Shit/Medic Warcasket</li>
     <li IfModActive="shunter.shipcrackerwarcasket">Common/Mods and Shit/Shipcracker Warcasket</li>
+    <li IfModActive="shunter.hemophagewarcasket">Common/Mods and Shit/Hemophage Warcasket</li>
+    <li IfModActive="OELS.MapVehicles.OceanExpansion">Common/Mods and Shit/Map Vehicles Ocean Expansion</li>
     <li IfModActive="vanillaexpanded.vfesecurity">Common/Mods and Shit/VFE Security</li>
     <!-- Searchlight keeps its own project only without Progression Furniture; with it, the searchlight is on electric lights -->
     <li IfModActive="vanillaexpanded.vfesecurity" IfModNotActive="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Common/Mods and Shit/VFE Security Without Progression Furniture</li>
@@ -123,6 +136,7 @@
     <li IfModActive="det.keshig">Common/Mods and Shit/Keshig</li>
     <li IfModActive="tug.Minotaur">Common/Mods and Shit/Roo Minotaur Base</li>
     <li IfModActive="tug.Satyr">Common/Mods and Shit/Roo Satyr</li>
+    <li IfModActive="tug.SatyrFaun.Expanded">Common/Mods and Shit/Roo Satyr and Faun</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Common/Mods and Shit/VFE Settlers</li>
     <li IfModActive="VexedTrees980.RimElvesBiotech">Common/Mods and Shit/Rim-Elves</li>
     <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods and Shit/Mythic Ages Ranged</li>

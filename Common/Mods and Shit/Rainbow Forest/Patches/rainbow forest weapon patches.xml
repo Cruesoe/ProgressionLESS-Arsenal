@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- These guns inherit a Gunsmithing recipe from BaseMakeableGun. Removing the
-       child recipeMaker exposes that inherited recipe, so explicitly null it. -->
+  <!-- Removing the recipeMaker would expose the Gunsmithing recipe inherited from BaseMakeableGun, so it is nulled -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[(defName="TWRL_Gun_RainbowMinimi" or defName="TWRL_Gun_RainbowRevolver" or defName="TWRL_Gun_RainbowShotgun")]/recipeMaker</xpath>
     <value>

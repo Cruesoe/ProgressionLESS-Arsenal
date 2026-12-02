@@ -5,13 +5,14 @@
     <defName>Ferny_FireBombs</defName>
     <label>fire bombs</label>
     <description>Craft small clay vessels packed with flammable fuel for thrown incendiary attacks.</description>
-    <baseCost>100</baseCost>
+    <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tab>Ferny_Arsenal</tab>
     <researchViewX>1.00</researchViewX>
     <researchViewY>0.70</researchViewY>
     <prerequisites>
       <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Weapons</li>
+      <li>Ferny_Knife</li>
     </prerequisites>
   </ResearchProjectDef>
 

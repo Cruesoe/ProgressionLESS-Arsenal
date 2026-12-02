@@ -11,7 +11,7 @@
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Arsenal adds up to [b]346 research projects[/b] depending on your mods. This fork groups them into [b]at most 125[/b] weapon families:
+Progression: Arsenal adds up to [b]348 research projects[/b] depending on your mods. This fork groups them into [b]at most 125[/b] weapon families:
 [list]
 [*][b]Tribal:[/b] Weapons, Ranged weapons, Heavy tribal weapons, Megafauna bows
 [*][b]Neolithic:[/b] Hatchets, Axes, Smithed blades, String instruments

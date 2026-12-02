@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- 524 conventional cartridge/shell recipes. Preserve specialty gates; no extra Advanced ammunition for ordinary AP. -->
+  <!-- Preserves specialty gates; ordinary AP gets no extra Advanced ammunition -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2137,7 +2137,7 @@
     </match>
   </Operation>
 
-  <!-- 6 launcher AP/AP-I/APHE recipes. Preserve Advanced ammunition on Incendiary/APHE. -->
+  <!-- Incendiary and APHE keep Advanced ammunition -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2202,7 +2202,7 @@
     </match>
   </Operation>
 
-  <!-- 13 autocannon/20x42mm grenade recipes. Preserve launcher, timed fuze and electronic gates. -->
+  <!-- Preserves launcher, timed fuze and electronic gates -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2295,7 +2295,7 @@
     </match>
   </Operation>
 
-  <!-- 4 57x348mm SR cannon recipes. Preserve heavy weapons, timed fuze and advanced ammo gates. -->
+  <!-- Preserves heavy weapons, timed fuze and advanced ammo gates -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2352,7 +2352,7 @@
     </match>
   </Operation>
 
-  <!-- 6 30x64mm/GAE fuel cell recipes: preserve CE_AdvancedLaunchers and Firefoam. -->
+  <!-- Preserves CE_AdvancedLaunchers and Firefoam -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2417,7 +2417,7 @@
     </match>
   </Operation>
 
-  <!-- Signal flares (2). Preserve DisruptorFlares (bioferrite), CE_Launchers (GAE ordinary). -->
+  <!-- Preserves DisruptorFlares (bioferrite) and CE_Launchers (GAE ordinary) -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2466,7 +2466,7 @@
     </match>
   </Operation>
 
-  <!-- GAE charged demolition: manufacturing exception. Preserve ChargedShot/CE_AdvancedAmmo. Other charged, laser and plasma excluded. -->
+  <!-- GAE charged demolition only; preserves ChargedShot and CE_AdvancedAmmo -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/RecipeDef[defName="MakeAmmo_ChargedDemolition"][not(researchPrerequisite="Ferny_AmmunitionManufacturing")][not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationAdd">
@@ -2499,7 +2499,7 @@
     </match>
   </Operation>
 
-  <!-- Metal black powder (9). Preserve powder gates. MO musket/blunderbuss: DankPyon_Gunpowder. -->
+  <!-- Preserves powder gates; Medieval Overhaul's musket and blunderbuss use DankPyon_Gunpowder -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2576,7 +2576,7 @@
     </match>
   </Operation>
 
-  <!-- Shared loading bench does not imply Ammunition manufacturing. -->
+  <!-- The shared loading bench does not imply Ammunition manufacturing -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/RecipeDef[defName="MakeAmmo_Nail"][not(researchPrerequisite="Smithing")][not(researchPrerequisites)]</xpath>
     <match Class="PatchOperationAdd">
@@ -2609,7 +2609,7 @@
     </match>
   </Operation>
 
-  <!-- Catapult boulders (4, bulk included). Preserve DankPyon_Tar. -->
+  <!-- Preserves DankPyon_Tar -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2666,7 +2666,7 @@
     </match>
   </Operation>
 
-  <!-- Native/GAE railgun sabots (4). Preserve existing VWE_MassDrivers. No added Ammunition manufacturing. Other railgun recipes excluded from this group. -->
+  <!-- Native and GAE railgun sabots only; preserves VWE_MassDrivers -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2723,7 +2723,6 @@
     </match>
   </Operation>
 
-  <!-- BioferriteIgnition excluded. -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2836,7 +2835,6 @@
     </match>
   </Operation>
 
-  <!-- Additional ammunition recipes (10): Ammunition manufacturing. -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2917,7 +2915,7 @@
     </match>
   </Operation>
 
-  <!-- Congreve rockets and LCL musket ammunition (4): basic Smithing. Preserve powder, steel and specialty gates. -->
+  <!-- Preserves powder, steel and specialty gates -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
@@ -2974,7 +2972,6 @@
     </match>
   </Operation>
 
-  <!-- Stone projectiles (2): Stonecutting. -->
   <Operation Class="PatchOperationConditional">
     <xpath>
       Defs/RecipeDef[
