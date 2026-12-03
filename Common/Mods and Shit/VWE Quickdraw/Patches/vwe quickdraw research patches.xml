@@ -5,5 +5,5 @@
   <Operation Class="PatchOperationReplace"><xpath>Defs/ResearchProjectDef[defName="VWE_Quickdraw"]/baseCost</xpath><value><baseCost>500</baseCost></value></Operation>
   <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="VWE_Gun_PDW"]/recipeMaker/researchPrerequisite</xpath><value><researchPrerequisite>Ferny_PDW</researchPrerequisite></value></Operation>
   <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="VWE_Gun_BullpupRifle"]/recipeMaker/researchPrerequisite</xpath><value><researchPrerequisite>Ferny_PDW</researchPrerequisite></value></Operation>
-  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="VWE_Gun_BullpupDMR"]/recipeMaker/researchPrerequisite</xpath><value><researchPrerequisite>Ferny_BullpupDMR</researchPrerequisite></value></Operation>
+  <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="VWE_Gun_BullpupDMR"]/recipeMaker/researchPrerequisite</xpath><value><researchPrerequisites><li>Ferny_ServiceRifle</li><li>Ferny_PDW</li></researchPrerequisites></value></Operation>
 </Patch>
