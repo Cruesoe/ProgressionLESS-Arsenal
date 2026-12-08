@@ -39,6 +39,7 @@
     <li IfModActive="DankPyon.Medieval.Overhaul.House.Roxmont">Common/Mods and Shit/MO House Roxmont</li>
     <li IfModActive="det.keshig">Common/Mods and Shit/Keshig</li>
     <li IfModActive="tug.Minotaur">Common/Mods and Shit/Roo Minotaur Base</li>
+    <li IfModActive="tug.Minotaur.Expanded">Common/Mods and Shit/Roo Minotaur Expanded</li>
     <li IfModActive="tug.Satyr">Common/Mods and Shit/Roo Satyr</li>
     <li IfModActive="tug.SatyrFaun.Expanded">Common/Mods and Shit/Roo Satyr and Faun</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Common/Mods and Shit/VFE Settlers</li>
@@ -135,6 +136,7 @@
     <li IfModActive="DankPyon.Medieval.Overhaul.House.Roxmont">Common/Mods and Shit/MO House Roxmont</li>
     <li IfModActive="det.keshig">Common/Mods and Shit/Keshig</li>
     <li IfModActive="tug.Minotaur">Common/Mods and Shit/Roo Minotaur Base</li>
+    <li IfModActive="tug.Minotaur.Expanded">Common/Mods and Shit/Roo Minotaur Expanded</li>
     <li IfModActive="tug.Satyr">Common/Mods and Shit/Roo Satyr</li>
     <li IfModActive="tug.SatyrFaun.Expanded">Common/Mods and Shit/Roo Satyr and Faun</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Common/Mods and Shit/VFE Settlers</li>
