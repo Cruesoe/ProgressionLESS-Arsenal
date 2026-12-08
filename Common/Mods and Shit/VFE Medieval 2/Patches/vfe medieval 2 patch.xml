@@ -38,6 +38,12 @@
             </match>
           </Operation>
           <Operation Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Ferny_Mace</researchPrerequisite>
+            </value>
+          </Operation>
+          <Operation Class="PatchOperationReplace">
             <xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]/recipeMaker/researchPrerequisite</xpath>
             <value>
               <researchPrerequisite>Ferny_HeavyMace</researchPrerequisite>
