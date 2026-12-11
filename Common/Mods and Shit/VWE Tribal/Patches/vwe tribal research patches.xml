@@ -6,11 +6,15 @@
                     </mods>
                     <match Class="PatchOperationSequence">
                         <operations>
-                            <li Class="PatchOperationReplace">
+                            <!-- The Generic Ammo Experience for Combat Extended removes the tribal axe -->
+                            <li Class="PatchOperationConditional">
                                 <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_TribalAxe"]/label</xpath>
-                                <value>
-                                    <label>makeshift axe</label>
-                                </value>
+                                <match Class="PatchOperationReplace">
+                                    <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_TribalAxe"]/label</xpath>
+                                    <value>
+                                        <label>makeshift axe</label>
+                                    </value>
+                                </match>
                             </li>
                             <li Class="PatchOperationReplace">
                                 <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_HeavyClub"]/recipeMaker/researchPrerequisite</xpath>
@@ -24,11 +28,14 @@
                                     <researchPrerequisite>VFET_Weapons</researchPrerequisite>
                                 </value>
                             </li>
-                            <li Class="PatchOperationReplace">
+                            <li Class="PatchOperationConditional">
                                 <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_TribalAxe"]/recipeMaker/researchPrerequisite</xpath>
-                                <value>
-                                    <researchPrerequisite>VFET_Weapons</researchPrerequisite>
-                                </value>
+                                <match Class="PatchOperationReplace">
+                                    <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_TribalAxe"]/recipeMaker/researchPrerequisite</xpath>
+                                    <value>
+                                        <researchPrerequisite>VFET_Weapons</researchPrerequisite>
+                                    </value>
+                                </match>
                             </li>
                             <li Class="PatchOperationReplace">
                                 <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_Shiv"]/recipeMaker/researchPrerequisite</xpath>
