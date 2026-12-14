@@ -54,6 +54,7 @@
     <li IfModActive="XMB.AncientMiningIndustry.MO">Common/Mods and Shit/Ancient Mining Industry</li>
     <li IfModActive="sarg.alphabiomes">Common/Mods and Shit/Alpha Biomes</li>
     <li IfModActive="VanillaExpanded.VWEHW">Common/Mods and Shit/VWE Heavy Weapons</li>
+    <li IfModActiveAll="VanillaExpanded.VWEHW,VanillaExpanded.vwe">Common/Mods and Shit/VWE Heavy Weapons With VE Weapons</li>
     <li IfModActive="Turkler.Advanced.Armaments">Common/Mods and Shit/Advanced Armaments</li>
     <li IfModActive="ICC.AOV.OSEC">Common/Mods and Shit/Arsenal Orbital Security</li>
     <li IfModActive="zal.ionweaponry">Common/Mods and Shit/Ion Weaponry</li>
@@ -148,6 +149,7 @@
     <li IfModActive="XMB.AncientMiningIndustry.MO">Common/Mods and Shit/Ancient Mining Industry</li>
     <li IfModActive="sarg.alphabiomes">Common/Mods and Shit/Alpha Biomes</li>
     <li IfModActive="VanillaExpanded.VWEHW">Common/Mods and Shit/VWE Heavy Weapons</li>
+    <li IfModActiveAll="VanillaExpanded.VWEHW,VanillaExpanded.vwe">Common/Mods and Shit/VWE Heavy Weapons With VE Weapons</li>
     <li IfModActive="Turkler.Advanced.Armaments">Common/Mods and Shit/Advanced Armaments</li>
     <li IfModActive="ICC.AOV.OSEC">Common/Mods and Shit/Arsenal Orbital Security</li>
     <li IfModActive="zal.ionweaponry">Common/Mods and Shit/Ion Weaponry</li>

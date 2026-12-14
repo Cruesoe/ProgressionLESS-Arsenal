@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VWE_Gun_HeavyFlamer"]/recipeMaker/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="VWE_Gun_HeavyFlamer"]/recipeMaker/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisites>
+          <li>Ferny_Flamethrower</li>
+          <li>BiofuelRefining</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+  </Operation>
+</Patch>
