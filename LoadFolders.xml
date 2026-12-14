@@ -1,10 +1,8 @@
 <loadFolders>
   <v1.6>
     <li IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/LongBladesWithoutMedievalOverhaul</li>
-    <!-- Listed before the rest so its patches run after every other folder's -->
     <li>Common/Merged</li>
     <li>/</li>
-    <!-- Above Common so the multi-barrel turrets move after the VFE Security folders' patches, as they did from Common -->
     <li IfModActive="vanillaexpanded.vfesecurity">Common/Mods and Shit/VFESecurityMultibarrel</li>
     <li>Common</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
@@ -97,10 +95,8 @@
   </v1.6>
   <v1.7>
     <li IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/LongBladesWithoutMedievalOverhaul</li>
-    <!-- Listed before the rest so its patches run after every other folder's -->
     <li>Common/Merged</li>
     <li>/</li>
-    <!-- Above Common so the multi-barrel turrets move after the VFE Security folders' patches, as they did from Common -->
     <li IfModActive="vanillaexpanded.vfesecurity">Common/Mods and Shit/VFESecurityMultibarrel</li>
     <li>Common</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
