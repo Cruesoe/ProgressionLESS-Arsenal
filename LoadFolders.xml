@@ -1,6 +1,5 @@
 <loadFolders>
   <v1.6>
-    <!-- Listed first so it runs after Merged and every other folder, once every item has moved -->
     <li IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/LongBladesWithoutMedievalOverhaul</li>
     <!-- Listed before the rest so its patches run after every other folder's -->
     <li>Common/Merged</li>
@@ -97,7 +96,6 @@
     <li IfModActiveAll="CETeam.CombatExtended,OskarPotocki.VFE.Tribals,VanillaExpanded.VWETB" IfModNotActive="ceprogression.ammo,Rosalina.Mating.Press">Common/Mods and Shit/Combat Extended - Ammunition - VWE Tribal Without Generic Ammo Experience</li>
   </v1.6>
   <v1.7>
-    <!-- Listed first so it runs after Merged and every other folder, once every item has moved -->
     <li IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/LongBladesWithoutMedievalOverhaul</li>
     <!-- Listed before the rest so its patches run after every other folder's -->
     <li>Common/Merged</li>
