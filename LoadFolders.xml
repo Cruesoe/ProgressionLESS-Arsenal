@@ -1,11 +1,8 @@
 <loadFolders>
   <v1.6>
-    <!-- Listed first so it runs after Merged and every other folder, once every item has moved -->
     <li IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/LongBladesWithoutMedievalOverhaul</li>
-    <!-- Listed before the rest so its patches run after every other folder's -->
     <li>Common/Merged</li>
     <li>/</li>
-    <!-- Above Common so the multi-barrel turrets move after the VFE Security folders' patches, as they did from Common -->
     <li IfModActive="vanillaexpanded.vfesecurity">Common/Mods and Shit/VFESecurityMultibarrel</li>
     <li>Common</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
@@ -57,6 +54,7 @@
     <li IfModActive="XMB.AncientMiningIndustry.MO">Common/Mods and Shit/Ancient Mining Industry</li>
     <li IfModActive="sarg.alphabiomes">Common/Mods and Shit/Alpha Biomes</li>
     <li IfModActive="VanillaExpanded.VWEHW">Common/Mods and Shit/VWE Heavy Weapons</li>
+    <li IfModActiveAll="VanillaExpanded.VWEHW,VanillaExpanded.vwe">Common/Mods and Shit/VWE Heavy Weapons With VE Weapons</li>
     <li IfModActive="Turkler.Advanced.Armaments">Common/Mods and Shit/Advanced Armaments</li>
     <li IfModActive="ICC.AOV.OSEC">Common/Mods and Shit/Arsenal Orbital Security</li>
     <li IfModActive="zal.ionweaponry">Common/Mods and Shit/Ion Weaponry</li>
@@ -97,12 +95,9 @@
     <li IfModActiveAll="CETeam.CombatExtended,OskarPotocki.VFE.Tribals,VanillaExpanded.VWETB" IfModNotActive="ceprogression.ammo,Rosalina.Mating.Press">Common/Mods and Shit/Combat Extended - Ammunition - VWE Tribal Without Generic Ammo Experience</li>
   </v1.6>
   <v1.7>
-    <!-- Listed first so it runs after Merged and every other folder, once every item has moved -->
     <li IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/LongBladesWithoutMedievalOverhaul</li>
-    <!-- Listed before the rest so its patches run after every other folder's -->
     <li>Common/Merged</li>
     <li>/</li>
-    <!-- Above Common so the multi-barrel turrets move after the VFE Security folders' patches, as they did from Common -->
     <li IfModActive="vanillaexpanded.vfesecurity">Common/Mods and Shit/VFESecurityMultibarrel</li>
     <li>Common</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
@@ -154,6 +149,7 @@
     <li IfModActive="XMB.AncientMiningIndustry.MO">Common/Mods and Shit/Ancient Mining Industry</li>
     <li IfModActive="sarg.alphabiomes">Common/Mods and Shit/Alpha Biomes</li>
     <li IfModActive="VanillaExpanded.VWEHW">Common/Mods and Shit/VWE Heavy Weapons</li>
+    <li IfModActiveAll="VanillaExpanded.VWEHW,VanillaExpanded.vwe">Common/Mods and Shit/VWE Heavy Weapons With VE Weapons</li>
     <li IfModActive="Turkler.Advanced.Armaments">Common/Mods and Shit/Advanced Armaments</li>
     <li IfModActive="ICC.AOV.OSEC">Common/Mods and Shit/Arsenal Orbital Security</li>
     <li IfModActive="zal.ionweaponry">Common/Mods and Shit/Ion Weaponry</li>
