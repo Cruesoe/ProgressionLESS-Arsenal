@@ -11,20 +11,20 @@
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Arsenal adds up to [b]363 research projects[/b] depending on your mods. This fork groups them into [b]at most 128[/b] weapon families:
+Progression: Arsenal adds up to [b]363 research projects[/b] depending on your mods. This fork groups them into [b]at most 125[/b] weapon families:
 [list]
 [*][b]Tribal:[/b] Weapons, Ranged weapons, Heavy tribal weapons, Megafauna bows
-[*][b]Neolithic:[/b] Hatchets, Axes, Smithed blades, String instruments, Barricades
-[*][b]Medieval:[/b] Swords, Great swords, Battle axes and pikes, Great axes, War axes, Heavy maces, Two-handed and Military maces, Composite bows and crossbows, Longbows, Matchlock guns, Sandbags
+[*][b]Neolithic:[/b] Hatchets, Axes, Smithed blades, String instruments
+[*][b]Medieval:[/b] Swords, Great swords, Battle axes and pikes, Great axes, War axes, Heavy maces, Two-handed and Military maces, Composite bows and crossbows, Longbows, Matchlock guns
 [*][b]Industrial guns:[/b] Revolvers, Frontier guns, Blowback guns, Gas-operated SMGs, LMGs and carbines, Shotguns, Combat shotguns, Hunting rifles, Precision rifles, Marksman rifles, Sniper rifles
 [*][b]Industrial heavy weapons:[/b] Grenade launchers, Gas grenade launchers, Mortar shells, Artillery, Heavy rocket launchers, Powered weapons, Multi-barrel guns, Non-lethal guns, Tox weapons
 [*][b]Industrial defenses:[/b] Gun turrets, Concealed turrets, Non-lethal turrets, Multi-barrel turrets, Field fortifications
-[*][b]Warcaskets:[/b] Warcasket sets, Heavy warcasket sets, Warcasket melee weapons, Warcasket guns, Warcasket emergency exit
+[*][b]Warcaskets:[/b] Warcasket sets, Heavy warcasket sets, Warcasket melee weapons, Warcasket guns
 [*][b]Spacer:[/b] Charge pistols, Charge rifles and shotguns, Lance rifles, Spacer grenades, Charge turrets, Spacer IEDs, Impact, Ion, Laser, Salvaged laser, Gauss, Pulse, Phase and Fusion weapons, Rocketswarm launchers
 [/list]
 Weapons from different mods share a project when they share a family and a stage, so a weapon from one mod unlocks alongside its matching weapons from others.
 
-Everything stays in the same era, and still needs the other research it did before: flamer turrets still need biofuel refining, and each gas missile and gas grenade launcher still needs its disease research. Every industrial IED trap unlocks with IEDs.
+Everything stays in the same era, and still needs the other research it did before: flamer turrets still need biofuel refining, and each gas missile and gas grenade launcher still needs its disease research. Every industrial IED trap unlocks with IEDs. Barricades need VFE Tribals' Construction when it's loaded, and sandbags need Stonecutting. With Warcasket Rework, the warcasket exit modes unlock with the warcasket projects.
 
 [h2]Compatibility[/h2]
 Keeps all of the original's mod support:

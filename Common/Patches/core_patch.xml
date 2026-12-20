@@ -259,25 +259,17 @@
   <Operation Class="PatchOperationReplace"><xpath>Defs/ResearchProjectDef[defName="ChargedShot"]/generalRules/rulesStrings</xpath><value><rulesStrings><li>subject-&gt;charge rifles</li><li>subject_story-&gt;armed its soldiers with pulse-charged rifles</li><li>subject_gerund-&gt;crafting charge rifles</li></rulesStrings></value></Operation>
   <Operation Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Gun_ChargeLance"]/recipeMaker/researchPrerequisite</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Gun_ChargeLance"]/recipeMaker/researchPrerequisite</xpath><value><researchPrerequisite>Ferny_ChargeLance</researchPrerequisite></value></match></Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="Barricade"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/ThingDef[defName="Barricade"]/researchPrerequisites</xpath>
-      <value><researchPrerequisites><li>Ferny_Barricade</li></researchPrerequisites></value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="Barricade"]</xpath>
-      <value><researchPrerequisites><li>Ferny_Barricade</li></researchPrerequisites></value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="Sandbags"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/ThingDef[defName="Sandbags"]/researchPrerequisites</xpath>
-      <value><researchPrerequisites><li>Ferny_Sandbags</li></researchPrerequisites></value>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Sandbags"]/researchPrerequisites[li="Stonecutting"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Sandbags"]/researchPrerequisites</xpath>
+        <value><li>Stonecutting</li></value>
+      </nomatch>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>Defs/ThingDef[defName="Sandbags"]</xpath>
-      <value><researchPrerequisites><li>Ferny_Sandbags</li></researchPrerequisites></value>
+      <value><researchPrerequisites><li>Stonecutting</li></researchPrerequisites></value>
     </nomatch>
   </Operation>
 </Patch>

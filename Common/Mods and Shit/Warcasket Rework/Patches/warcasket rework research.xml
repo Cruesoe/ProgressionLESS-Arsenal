@@ -4,6 +4,10 @@
     <xpath>Defs/ResearchProjectDef[defName="VFEP_WarcasketRemoval"]/prerequisites</xpath>
     <value><prerequisites><li>VFEP_Warcaskets</li></prerequisites></value>
   </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFEP_SpacerWarcaskets"]/prerequisites</xpath>
+    <value><li>VFEP_WarcasketRemoval</li></value>
+  </Operation>
 
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/WarcasketHangar.WarcasketExitResearchDef[defName="WCH_ExitPolicyResearch"]/tier1Research</xpath>
@@ -19,7 +23,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/WarcasketHangar.WarcasketExitResearchDef[defName="WCH_ExitPolicyResearch"]/tier4Research</xpath>
-    <value><tier4Research>Ferny_WarcasketEmergencyExit</tier4Research></value>
+    <value><tier4Research>VFEP_SpacerWarcaskets</tier4Research></value>
   </Operation>
 
   <Operation Class="PatchOperationAdd">
