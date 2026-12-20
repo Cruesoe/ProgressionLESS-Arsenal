@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Vanilla Arsenal's stun grenade is the one crafted; the VE Weapons def stays for other mods' references -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker</xpath>
+    </match>
+  </Operation>
+</Patch>

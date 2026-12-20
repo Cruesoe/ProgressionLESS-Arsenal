@@ -11,15 +11,15 @@
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Arsenal adds up to [b]348 research projects[/b] depending on your mods. This fork groups them into [b]at most 125[/b] weapon families:
+Progression: Arsenal adds up to [b]363 research projects[/b] depending on your mods. This fork groups them into [b]at most 128[/b] weapon families:
 [list]
 [*][b]Tribal:[/b] Weapons, Ranged weapons, Heavy tribal weapons, Megafauna bows
-[*][b]Neolithic:[/b] Hatchets, Axes, Smithed blades, String instruments
-[*][b]Medieval:[/b] Swords, Great swords, Battle axes and pikes, Great axes, War axes, Heavy maces, Two-handed and Military maces, Composite bows and crossbows, Longbows, Matchlock guns
+[*][b]Neolithic:[/b] Hatchets, Axes, Smithed blades, String instruments, Barricades
+[*][b]Medieval:[/b] Swords, Great swords, Battle axes and pikes, Great axes, War axes, Heavy maces, Two-handed and Military maces, Composite bows and crossbows, Longbows, Matchlock guns, Sandbags
 [*][b]Industrial guns:[/b] Revolvers, Frontier guns, Blowback guns, Gas-operated SMGs, LMGs and carbines, Shotguns, Combat shotguns, Hunting rifles, Precision rifles, Marksman rifles, Sniper rifles
 [*][b]Industrial heavy weapons:[/b] Grenade launchers, Gas grenade launchers, Mortar shells, Artillery, Heavy rocket launchers, Powered weapons, Multi-barrel guns, Non-lethal guns, Tox weapons
 [*][b]Industrial defenses:[/b] Gun turrets, Concealed turrets, Non-lethal turrets, Multi-barrel turrets, Field fortifications
-[*][b]Warcaskets:[/b] Warcasket sets, Heavy warcasket sets, Warcasket melee weapons, Warcasket guns
+[*][b]Warcaskets:[/b] Warcasket sets, Heavy warcasket sets, Warcasket melee weapons, Warcasket guns, Warcasket emergency exit
 [*][b]Spacer:[/b] Charge pistols, Charge rifles and shotguns, Lance rifles, Spacer grenades, Charge turrets, Spacer IEDs, Impact, Ion, Laser, Salvaged laser, Gauss, Pulse, Phase and Fusion weapons, Rocketswarm launchers
 [/list]
 Weapons from different mods share a project when they share a family and a stage, so a weapon from one mod unlocks alongside its matching weapons from others.
@@ -38,7 +38,7 @@ Keeps all of the original's mod support:
 [*]Det's Xenotypes (Half-foot, Keshig, Venators, Pyrinth), Highborn, Geist Xenotype, Rim-Elves, Big and Small, and Roo's Minotaur and Satyr
 [*]Mythic Ages, Biomes! Mushkin, Rainbow Forest, Firefoam Things, Ancient Mining Industry, Reel's Turret Pipes, and As Above So Below 2
 [*]Ushanka's Glittertech Expansion and Biological Warfare, Fireworks, and Bionic modularity
-[*]Eventide, Medic, Shipcracker and Toxin warcaskets
+[*]Eventide, Medic, Shipcracker and Toxin warcaskets, and Warcasket Rework
 [*]Combat Extended, including Generic Ammo Experience; its grenades unlock with the matching Arsenal projects
 [*]Both Progression: Furniture and ProgressionLESS: Furniture
 [/list]

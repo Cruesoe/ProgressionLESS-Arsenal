@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="AM_TrapBlunt"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="AM_TrapBlunt"]/researchPrerequisites</xpath>
+      <value><researchPrerequisites><li>VFET_Weapons</li></researchPrerequisites></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="AM_TrapBlunt"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="AM_TrapBlunt"]</xpath>
+        <value><researchPrerequisites><li>VFET_Weapons</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+</Patch>

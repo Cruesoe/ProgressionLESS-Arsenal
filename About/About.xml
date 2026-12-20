@@ -30,7 +30,7 @@ Overhauls weapon progression.
 
 With Combat Extended, ammunition unlocks through research too: Ammunition manufacturing, after Machining and Gunpowder, unlocks the loading bench and standard cartridges, and specialty ammo unlocks with its weapons. Based on CE Progression Ammunition by Pluri.
 
-The "LESS" is less research: Progression: Arsenal adds up to 350 research projects depending on your mods. This fork groups them into at most 125, such as Swords, Revolvers, Gun turrets and Charge pistols. Everything stays in the same era, and still needs the other research it did before.
+The "LESS" is less research: Progression: Arsenal adds up to 363 research projects depending on your mods. This fork groups them into at most 128, such as Swords, Revolvers, Gun turrets and Charge pistols. Everything stays in the same era, and still needs the other research it did before.
 
 Forked from Progression: Arsenal by ferny.
 Huge thanks to ferny for the original mod and all the Progression work this builds on. Replaces the original; do not use both.
@@ -57,6 +57,8 @@ For a really good modpack, check out The Progression Modpack on the Steam Worksh
     <li>VanillaExpanded.VWEFT</li>
     <li>VanillaExpanded.VWEQ</li>
     <li>det.vanillaarsenal</li>
+    <li>ferny.progressioneducation</li>
+    <li>cruesoe.progressionlesseducation</li>
     <li>Smxrez.nonlethalreexamined</li>
     <li>OskarPotocki.VFE.Medieval2</li>
     <li>tug.Minotaur</li>
@@ -98,5 +100,8 @@ For a really good modpack, check out The Progression Modpack on the Steam Worksh
     <li>CETeam.CombatExtended</li>
     <li>Rosalina.Mating.Press</li>
     <li>WhoUp.TweakingThey.BalanceRn</li>
+    <li>Kim.WarcasketRework</li>
+    <li>sarg.alphamemes</li>
+    <li>VanillaExpanded.VFEFactory</li>
   </loadAfter>
 </ModMetaData>
