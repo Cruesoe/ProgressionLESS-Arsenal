@@ -94,24 +94,4 @@
                         </operations>
                     </match>
                 </Operation>
-                <Operation Class="PatchOperationConditional">
-                    <xpath>Defs/ThingDef[defName="Barricade"]/researchPrerequisites</xpath>
-                    <match Class="PatchOperationConditional">
-                        <xpath>Defs/ThingDef[defName="Barricade"]/researchPrerequisites[li="VFET_Construction"]</xpath>
-                        <nomatch Class="PatchOperationAdd">
-                            <xpath>Defs/ThingDef[defName="Barricade"]/researchPrerequisites</xpath>
-                            <value>
-                                <li>VFET_Construction</li>
-                            </value>
-                        </nomatch>
-                    </match>
-                    <nomatch Class="PatchOperationAdd">
-                        <xpath>Defs/ThingDef[defName="Barricade"]</xpath>
-                        <value>
-                            <researchPrerequisites>
-                                <li>VFET_Construction</li>
-                            </researchPrerequisites>
-                        </value>
-                    </nomatch>
-                </Operation>
 </Patch>
