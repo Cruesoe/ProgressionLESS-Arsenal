@@ -11,7 +11,7 @@
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Arsenal adds up to [b]348 research projects[/b] depending on your mods. This fork groups them into [b]at most 125[/b] weapon families:
+Progression: Arsenal adds up to [b]363 research projects[/b] depending on your mods. This fork groups them into [b]at most 125[/b] weapon families:
 [list]
 [*][b]Tribal:[/b] Weapons, Ranged weapons, Heavy tribal weapons, Megafauna bows
 [*][b]Neolithic:[/b] Hatchets, Axes, Smithed blades, String instruments
@@ -24,7 +24,7 @@ Progression: Arsenal adds up to [b]348 research projects[/b] depending on your m
 [/list]
 Weapons from different mods share a project when they share a family and a stage, so a weapon from one mod unlocks alongside its matching weapons from others.
 
-Everything stays in the same era, and still needs the other research it did before: flamer turrets still need biofuel refining, and each gas missile and gas grenade launcher still needs its disease research. Every industrial IED trap unlocks with IEDs.
+Everything stays in the same era, and still needs the other research it did before: flamer turrets still need biofuel refining, and each gas missile and gas grenade launcher still needs its disease research. Every industrial IED trap unlocks with IEDs. Barricades need VFE Tribals' Construction when it's loaded, and sandbags need Stonecutting. With Warcasket Rework, the warcasket exit modes unlock with the warcasket projects.
 
 [h2]Compatibility[/h2]
 Keeps all of the original's mod support:
@@ -38,7 +38,7 @@ Keeps all of the original's mod support:
 [*]Det's Xenotypes (Half-foot, Keshig, Venators, Pyrinth), Highborn, Geist Xenotype, Rim-Elves, Big and Small, and Roo's Minotaur and Satyr
 [*]Mythic Ages, Biomes! Mushkin, Rainbow Forest, Firefoam Things, Ancient Mining Industry, Reel's Turret Pipes, and As Above So Below 2
 [*]Ushanka's Glittertech Expansion and Biological Warfare, Fireworks, and Bionic modularity
-[*]Eventide, Medic, Shipcracker and Toxin warcaskets
+[*]Eventide, Medic, Shipcracker and Toxin warcaskets, and Warcasket Rework
 [*]Combat Extended, including Generic Ammo Experience; its grenades unlock with the matching Arsenal projects
 [*]Both Progression: Furniture and ProgressionLESS: Furniture
 [/list]

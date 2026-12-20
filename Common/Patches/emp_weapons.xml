@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Weapon_GrenadeEMP"]/recipeMaker/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Weapon_GrenadeEMP"]/recipeMaker/researchPrerequisites</xpath>
+      <value><li>Ferny_FragGrenades</li></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Weapon_GrenadeEMP"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Weapon_GrenadeEMP"]/recipeMaker</xpath>
+        <value><researchPrerequisites><li>Ferny_FragGrenades</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Gun_EmpLauncher"]/recipeMaker/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Gun_EmpLauncher"]/recipeMaker/researchPrerequisites</xpath>
+      <value><li>Ferny_FragGrenades</li><li>Gunsmithing</li></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Gun_EmpLauncher"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Gun_EmpLauncher"]/recipeMaker</xpath>
+        <value><researchPrerequisites><li>Ferny_FragGrenades</li><li>Gunsmithing</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Shell_EMP"]/recipeMaker/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Shell_EMP"]/recipeMaker/researchPrerequisites</xpath>
+      <value><li>Ferny_FragGrenades</li><li>Mortars</li></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Shell_EMP"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Shell_EMP"]/recipeMaker</xpath>
+        <value><researchPrerequisites><li>Ferny_FragGrenades</li><li>Mortars</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+  <!-- VFE Factory's ammunition press -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PipeSystem.ProcessDef[defName="VFEFactory_MakeEMPShells"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/PipeSystem.ProcessDef[defName="VFEFactory_MakeEMPShells"]/researchPrerequisites</xpath>
+      <value><li>Ferny_FragGrenades</li><li>Mortars</li></value>
+    </match>
+  </Operation>
+</Patch>

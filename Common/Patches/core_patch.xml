@@ -258,4 +258,18 @@
   <Operation Class="PatchOperationReplace"><xpath>Defs/ResearchProjectDef[defName="ChargedShot"]/description</xpath><value><description>Craft burst-fire rifles that energize each projectile with an unstable pulse for exceptional damage and armor penetration.</description></value></Operation>
   <Operation Class="PatchOperationReplace"><xpath>Defs/ResearchProjectDef[defName="ChargedShot"]/generalRules/rulesStrings</xpath><value><rulesStrings><li>subject-&gt;charge rifles</li><li>subject_story-&gt;armed its soldiers with pulse-charged rifles</li><li>subject_gerund-&gt;crafting charge rifles</li></rulesStrings></value></Operation>
   <Operation Class="PatchOperationConditional"><xpath>Defs/ThingDef[defName="Gun_ChargeLance"]/recipeMaker/researchPrerequisite</xpath><match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="Gun_ChargeLance"]/recipeMaker/researchPrerequisite</xpath><value><researchPrerequisite>Ferny_ChargeLance</researchPrerequisite></value></match></Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Sandbags"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Sandbags"]/researchPrerequisites[li="Stonecutting"]</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Sandbags"]/researchPrerequisites</xpath>
+        <value><li>Stonecutting</li></value>
+      </nomatch>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Sandbags"]</xpath>
+      <value><researchPrerequisites><li>Stonecutting</li></researchPrerequisites></value>
+    </nomatch>
+  </Operation>
 </Patch>

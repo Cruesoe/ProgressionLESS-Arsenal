@@ -72,6 +72,33 @@
   </Operation>
 
   <Operation Class="PatchOperationConditional">
+    <xpath>
+      Defs/RecipeDef[defName="MakeEMPGrenade"][
+        not(researchPrerequisite="Ferny_FragGrenades")
+        and not(researchPrerequisites/li="Ferny_FragGrenades")
+      ]
+    </xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RecipeDef[defName="MakeEMPGrenade"]/researchPrerequisites</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[defName="MakeEMPGrenade"]/researchPrerequisites</xpath>
+        <value>
+          <li>Ferny_FragGrenades</li>
+        </value>
+      </match>
+
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[defName="MakeEMPGrenade"]</xpath>
+        <value>
+          <researchPrerequisites>
+            <li>Ferny_FragGrenades</li>
+          </researchPrerequisites>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_SmokeGrenades"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>

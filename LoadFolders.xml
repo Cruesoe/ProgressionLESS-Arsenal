@@ -27,6 +27,8 @@
     <li IfModActive="VanillaExpanded.vwe">Common/Mods and Shit/VE Weapons</li>
     <li IfModActive="VanillaExpanded.VWEMS">Common/Mods and Shit/VWE Makeshift</li>
     <li IfModActive="det.vanillaarsenal">Common/Mods and Shit/Vanilla Arsenal</li>
+    <li IfModActive="VanillaExpanded.vwe" IfModNotActive="det.vanillaarsenal">Common/Mods and Shit/VE Weapons Without Vanilla Arsenal</li>
+    <li IfModActiveAll="VanillaExpanded.vwe,det.vanillaarsenal">Common/Mods and Shit/VE Weapons + Vanilla Arsenal</li>
     <li IfModActive="VanillaExpanded.VWEFT">Common/Mods and Shit/VWE Frontier</li>
     <li IfModActive="Smxrez.nonlethalreexamined">Common/Mods and Shit/Non-Lethal Re-Examined</li>
     <li IfModActive="det.epochspyrinth">Common/Mods and Shit/Pyrinth</li>
@@ -80,6 +82,7 @@
     <li IfModActive="Ushanka.BiologicalWarfare">Common/Mods and Shit/Ushankas Biological Warfare</li>
     <li IfModActive="telardo.Fireworks">Common/Mods and Shit/Fireworks</li>
     <li IfModActive="MrKociak.YABEMBionicModularity">Common/Mods and Shit/Bionic Modularity</li>
+    <li IfModActiveAll="sarg.alphamemes,OskarPotocki.VFE.Tribals,Ludeon.RimWorld.Ideology">Common/Mods and Shit/Alpha Memes + VFE Tribals</li>
     <!-- Warhammers without Medieval Overhaul: heavy maces when it exists, else mace -->
     <li IfModActive="oskarpotocki.vfe.medieval2,VanillaExpanded.vwe" IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/Heavy Maces</li>
     <li IfModNotActive="dankpyon.medieval.overhaul,oskarpotocki.vfe.medieval2,VanillaExpanded.vwe">Common/Mods and Shit/Maces</li>
@@ -108,6 +111,7 @@
     <li IfModActive="shunter.medicwarcasket">Common/Mods and Shit/Medic Warcasket</li>
     <li IfModActive="shunter.shipcrackerwarcasket">Common/Mods and Shit/Shipcracker Warcasket</li>
     <li IfModActive="shunter.hemophagewarcasket">Common/Mods and Shit/Hemophage Warcasket</li>
+    <li IfModActive="Kim.WarcasketRework">Common/Mods and Shit/Warcasket Rework</li>
     <li IfModActive="OELS.MapVehicles.OceanExpansion">Common/Mods and Shit/Map Vehicles Ocean Expansion</li>
     <li IfModActive="vanillaexpanded.vfesecurity">Common/Mods and Shit/VFE Security</li>
     <!-- Searchlight keeps its own project only without Progression Furniture; with it, the searchlight is on electric lights -->
@@ -122,6 +126,8 @@
     <li IfModActive="VanillaExpanded.vwe">Common/Mods and Shit/VE Weapons</li>
     <li IfModActive="VanillaExpanded.VWEMS">Common/Mods and Shit/VWE Makeshift</li>
     <li IfModActive="det.vanillaarsenal">Common/Mods and Shit/Vanilla Arsenal</li>
+    <li IfModActive="VanillaExpanded.vwe" IfModNotActive="det.vanillaarsenal">Common/Mods and Shit/VE Weapons Without Vanilla Arsenal</li>
+    <li IfModActiveAll="VanillaExpanded.vwe,det.vanillaarsenal">Common/Mods and Shit/VE Weapons + Vanilla Arsenal</li>
     <li IfModActive="VanillaExpanded.VWEFT">Common/Mods and Shit/VWE Frontier</li>
     <li IfModActive="Smxrez.nonlethalreexamined">Common/Mods and Shit/Non-Lethal Re-Examined</li>
     <li IfModActive="det.epochspyrinth">Common/Mods and Shit/Pyrinth</li>
@@ -175,6 +181,7 @@
     <li IfModActive="Ushanka.BiologicalWarfare">Common/Mods and Shit/Ushankas Biological Warfare</li>
     <li IfModActive="telardo.Fireworks">Common/Mods and Shit/Fireworks</li>
     <li IfModActive="MrKociak.YABEMBionicModularity">Common/Mods and Shit/Bionic Modularity</li>
+    <li IfModActiveAll="sarg.alphamemes,OskarPotocki.VFE.Tribals,Ludeon.RimWorld.Ideology">Common/Mods and Shit/Alpha Memes + VFE Tribals</li>
     <!-- Warhammers without Medieval Overhaul: heavy maces when it exists, else mace -->
     <li IfModActive="oskarpotocki.vfe.medieval2,VanillaExpanded.vwe" IfModNotActive="dankpyon.medieval.overhaul">Common/Mods and Shit/Heavy Maces</li>
     <li IfModNotActive="dankpyon.medieval.overhaul,oskarpotocki.vfe.medieval2,VanillaExpanded.vwe">Common/Mods and Shit/Maces</li>

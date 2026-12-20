@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker/researchPrerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker/researchPrerequisites</xpath>
+      <value><li>Ferny_FragGrenades</li></value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker</xpath>
+        <value><researchPrerequisites><li>Ferny_FragGrenades</li></researchPrerequisites></value>
+      </match>
+    </nomatch>
+  </Operation>
+</Patch>

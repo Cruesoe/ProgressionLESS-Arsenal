@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="VFEP_WarcasketRemoval"]/prerequisites</xpath>
+    <value><prerequisites><li>VFEP_Warcaskets</li></prerequisites></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="VFEP_SpacerWarcaskets"]/prerequisites</xpath>
+    <value><li>VFEP_WarcasketRemoval</li></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/WarcasketHangar.WarcasketExitResearchDef[defName="WCH_ExitPolicyResearch"]/tier1Research</xpath>
+    <value><tier1Research>VFEP_Warcaskets</tier1Research></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/WarcasketHangar.WarcasketExitResearchDef[defName="WCH_ExitPolicyResearch"]/tier2Research</xpath>
+    <value><tier2Research>VFEP_WarcasketRemoval</tier2Research></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/WarcasketHangar.WarcasketExitResearchDef[defName="WCH_ExitPolicyResearch"]/tier3Research</xpath>
+    <value><tier3Research>VFEP_SpacerWarcaskets</tier3Research></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/WarcasketHangar.WarcasketExitResearchDef[defName="WCH_ExitPolicyResearch"]/tier4Research</xpath>
+    <value><tier4Research>VFEP_SpacerWarcaskets</tier4Research></value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/WarcasketHangar.WarcasketExitResearchDef[defName="WCH_ExitPolicyResearch"]</xpath>
+    <value>
+      <tier1ExitMode>Locked</tier1ExitMode>
+      <tier2ExitMode>SurgeryOnly</tier2ExitMode>
+      <tier3ExitMode>FoundryAndForceExit</tier3ExitMode>
+      <tier4ExitMode>FoundryAndEmergencyEject</tier4ExitMode>
+    </value>
+  </Operation>
+</Patch>
