@@ -34,6 +34,10 @@
           <xpath>Defs/ThingDef[defName="MA_CapryakScatterbow"]</xpath>
           <value><recipeMaker><researchPrerequisite>Ferny_CapryakScatterbow</researchPrerequisite></recipeMaker></value>
         </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MA_VerdantBow"]</xpath>
+          <value><recipeMaker><researchPrerequisite>Ferny_CapryakScatterbow</researchPrerequisite></recipeMaker></value>
+        </li>
       </operations>
     </match>
   </Operation>

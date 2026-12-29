@@ -5,8 +5,9 @@
     <match Class="PatchOperationReplace">
       <xpath>Defs/ThingDef[defName="VWE_Gun_HeavyFlamer"]/recipeMaker/researchPrerequisite</xpath>
       <value>
+        <!-- Set here too, or the gun inherits Gunsmithing from BaseMakeableGun -->
+        <researchPrerequisite>Ferny_Flamethrower</researchPrerequisite>
         <researchPrerequisites>
-          <li>Ferny_Flamethrower</li>
           <li>BiofuelRefining</li>
         </researchPrerequisites>
       </value>
