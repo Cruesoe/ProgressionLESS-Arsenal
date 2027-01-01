@@ -13,6 +13,31 @@
   <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DV_Gun_GrenadeLauncher"]/recipeMaker/researchPrerequisite</xpath><value><researchPrerequisite>Ferny_GrenadeLauncher</researchPrerequisite></value></Operation>
   <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DV_Gun_DMR"]/recipeMaker/researchPrerequisite</xpath><value><researchPrerequisite>Ferny_ServiceRifle</researchPrerequisite></value></Operation>
   <Operation Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DV_Gun_ThermoRifle"]/recipeMaker/researchPrerequisite</xpath><value><researchPrerequisite>Ferny_MarksmanRifle</researchPrerequisite></value></Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DV_Gun_TommyGun"]/recipeMaker/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="DV_Gun_TommyGun"]/recipeMaker/researchPrerequisite</xpath>
+      <value><researchPrerequisite>Ferny_CombatHandgun</researchPrerequisite></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="DV_Gun_PeacekeeperShotgun"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="DV_Gun_PeacekeeperShotgun"]/recipeMaker</xpath>
+          <value>
+            <researchPrerequisite>Ferny_SawedOffShotgun</researchPrerequisite>
+            <researchPrerequisites><li>Ferny_SmokeGrenades</li></researchPrerequisites>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ResearchProjectDef[defName="Ferny_SawedOffShotgun"]/baseCost</xpath>
+          <value><baseCost>800</baseCost></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
 
   <Operation Class="PatchOperationReplace"><xpath>Defs/ResearchProjectDef[defName="Ferny_SmokeGrenades"]/label</xpath><value><label>non-lethal grenades</label></value></Operation>
   <Operation Class="PatchOperationReplace"><xpath>Defs/ResearchProjectDef[defName="Ferny_SmokeGrenades"]/description</xpath><value><description>Craft non-lethal grenades: smoke, tear gas and stun grenades.</description></value></Operation>
